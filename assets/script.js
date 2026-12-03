@@ -1,0 +1,3 @@
+const toggle=document.querySelector('.mobile-toggle');const links=document.querySelector('.navlinks');if(toggle&&links){toggle.addEventListener('click',()=>links.classList.toggle('open'));}
+const page=(location.pathname.split('/').pop()||'index.html');document.querySelectorAll('.navlinks a').forEach(a=>{if(a.getAttribute('href')===page)a.classList.add('active')});
+document.querySelectorAll('form[data-demo]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const box=form.querySelector('.form-message');if(box)box.textContent='Thank you! This is a static demo form. Connect it to an email service or backend to receive submissions.';form.reset()}));
